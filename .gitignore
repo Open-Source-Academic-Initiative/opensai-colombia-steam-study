@@ -1,0 +1,7 @@
+venv/
+.localbin/
+__pycache__/
+*.pyc
+*.log
+.pipeline_finished
+.partial_finished

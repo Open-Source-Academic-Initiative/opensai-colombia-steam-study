@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520">
+<rect width="100%" height="100%" fill="#fffdf7"/>
+<text x="220" y="28" font-family="Arial" font-size="20" font-weight="700" fill="#202124">Departamentos con mayor matrícula nueva STEAM acumulada</text>
+<text x="220" y="46" font-family="Arial" font-size="12" fill="#5f6368">Acumulado 2015-2024 sobre el panel departamental vigente</text>
+<text x="210" y="67" text-anchor="end" font-family="Arial" font-size="12" fill="#202124">Bogotá, D.C.</text>
+<rect x="220" y="50" width="700.0" height="24" fill="#1a73e8" rx="4"/>
+<text x="928.0" y="67" font-family="Arial" font-size="12" fill="#5f6368">1,046,191</text>
+<text x="210" y="101" text-anchor="end" font-family="Arial" font-size="12" fill="#202124">Antioquia</text>
+<rect x="220" y="84" width="286.9" height="24" fill="#1a73e8" rx="4"/>
+<text x="514.9" y="101" font-family="Arial" font-size="12" fill="#5f6368">428,721</text>
+<text x="210" y="135" text-anchor="end" font-family="Arial" font-size="12" fill="#202124">Valle del Cauca</text>
+<rect x="220" y="118" width="141.5" height="24" fill="#1a73e8" rx="4"/>
+<text x="369.5" y="135" font-family="Arial" font-size="12" fill="#5f6368">211,410</text>
+<text x="210" y="169" text-anchor="end" font-family="Arial" font-size="12" fill="#202124">Santander</text>
+<rect x="220" y="152" width="110.5" height="24" fill="#1a73e8" rx="4"/>
+<text x="338.5" y="169" font-family="Arial" font-size="12" fill="#5f6368">165,209</text>
+<text x="210" y="203" text-anchor="end" font-family="Arial" font-size="12" fill="#202124">Atlántico</text>
+<rect x="220" y="186" width="110.0" height="24" fill="#1a73e8" rx="4"/>
+<text x="338.0" y="203" font-family="Arial" font-size="12" fill="#5f6368">164,472</text>
+<text x="210" y="237" text-anchor="end" font-family="Arial" font-size="12" fill="#202124">Bolívar</text>
+<rect x="220" y="220" width="71.9" height="24" fill="#1a73e8" rx="4"/>
+<text x="299.9" y="237" font-family="Arial" font-size="12" fill="#5f6368">107,485</text>
+<text x="210" y="271" text-anchor="end" font-family="Arial" font-size="12" fill="#202124">Cundinamarca</text>
+<rect x="220" y="254" width="71.1" height="24" fill="#1a73e8" rx="4"/>
+<text x="299.1" y="271" font-family="Arial" font-size="12" fill="#5f6368">106,262</text>
+<text x="210" y="305" text-anchor="end" font-family="Arial" font-size="12" fill="#202124">Boyacá</text>
+<rect x="220" y="288" width="53.9" height="24" fill="#1a73e8" rx="4"/>
+<text x="281.9" y="305" font-family="Arial" font-size="12" fill="#5f6368">80,565</text>
+<text x="210" y="339" text-anchor="end" font-family="Arial" font-size="12" fill="#202124">Tolima</text>
+<rect x="220" y="322" width="50.9" height="24" fill="#1a73e8" rx="4"/>
+<text x="278.9" y="339" font-family="Arial" font-size="12" fill="#5f6368">76,013</text>
+<text x="210" y="373" text-anchor="end" font-family="Arial" font-size="12" fill="#202124">Norte de Santander</text>
+<rect x="220" y="356" width="49.4" height="24" fill="#1a73e8" rx="4"/>
+<text x="277.4" y="373" font-family="Arial" font-size="12" fill="#5f6368">73,877</text>
+<text x="210" y="407" text-anchor="end" font-family="Arial" font-size="12" fill="#202124">Risaralda</text>
+<rect x="220" y="390" width="42.0" height="24" fill="#1a73e8" rx="4"/>
+<text x="270.0" y="407" font-family="Arial" font-size="12" fill="#5f6368">62,744</text>
+<text x="210" y="441" text-anchor="end" font-family="Arial" font-size="12" fill="#202124">Cauca</text>
+<rect x="220" y="424" width="39.1" height="24" fill="#1a73e8" rx="4"/>
+<text x="267.1" y="441" font-family="Arial" font-size="12" fill="#5f6368">58,457</text>
+<text x="220" y="508" font-family="Arial" font-size="11" fill="#5f6368">Fuente: SNIES-MEN. La medida corresponde a departamento de oferta del programa.</text>
+</svg>

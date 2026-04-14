@@ -1,0 +1,269 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520">
+<rect width="100%" height="100%" fill="#fffdf7"/>
+<text x="80" y="28" font-family="Arial" font-size="20" font-weight="700" fill="#202124">Asociación entre entrega rezagada de equipos y nuevas firmas tecnológicas</text>
+<text x="80" y="46" font-family="Arial" font-size="12" fill="#5f6368">Observaciones departamentales semestrales; lag base seleccionado = 12 semestres</text>
+<line x1="80" y1="440" x2="920" y2="440" stroke="#202124" stroke-width="1.2"/>
+<line x1="80" y1="50" x2="80" y2="440" stroke="#202124" stroke-width="1.2"/>
+<line x1="80.0" y1="50" x2="80.0" y2="440" stroke="#f1f3f4" stroke-width="1"/>
+<text x="80.0" y="500" text-anchor="middle" font-family="Arial" font-size="11" fill="#5f6368">1</text>
+<line x1="248.0" y1="50" x2="248.0" y2="440" stroke="#f1f3f4" stroke-width="1"/>
+<text x="248.0" y="500" text-anchor="middle" font-family="Arial" font-size="11" fill="#5f6368">6529</text>
+<line x1="416.0" y1="50" x2="416.0" y2="440" stroke="#f1f3f4" stroke-width="1"/>
+<text x="416.0" y="500" text-anchor="middle" font-family="Arial" font-size="11" fill="#5f6368">13057</text>
+<line x1="584.0" y1="50" x2="584.0" y2="440" stroke="#f1f3f4" stroke-width="1"/>
+<text x="584.0" y="500" text-anchor="middle" font-family="Arial" font-size="11" fill="#5f6368">19585</text>
+<line x1="752.0" y1="50" x2="752.0" y2="440" stroke="#f1f3f4" stroke-width="1"/>
+<text x="752.0" y="500" text-anchor="middle" font-family="Arial" font-size="11" fill="#5f6368">26113</text>
+<line x1="920.0" y1="50" x2="920.0" y2="440" stroke="#f1f3f4" stroke-width="1"/>
+<text x="920.0" y="500" text-anchor="middle" font-family="Arial" font-size="11" fill="#5f6368">32641</text>
+<line x1="80" y1="440.0" x2="920" y2="440.0" stroke="#f1f3f4" stroke-width="1"/>
+<text x="70" y="444.0" text-anchor="end" font-family="Arial" font-size="11" fill="#5f6368">1</text>
+<line x1="80" y1="362.0" x2="920" y2="362.0" stroke="#f1f3f4" stroke-width="1"/>
+<text x="70" y="366.0" text-anchor="end" font-family="Arial" font-size="11" fill="#5f6368">150</text>
+<line x1="80" y1="284.0" x2="920" y2="284.0" stroke="#f1f3f4" stroke-width="1"/>
+<text x="70" y="288.0" text-anchor="end" font-family="Arial" font-size="11" fill="#5f6368">299</text>
+<line x1="80" y1="206.0" x2="920" y2="206.0" stroke="#f1f3f4" stroke-width="1"/>
+<text x="70" y="210.0" text-anchor="end" font-family="Arial" font-size="11" fill="#5f6368">448</text>
+<line x1="80" y1="128.0" x2="920" y2="128.0" stroke="#f1f3f4" stroke-width="1"/>
+<text x="70" y="132.0" text-anchor="end" font-family="Arial" font-size="11" fill="#5f6368">597</text>
+<line x1="80" y1="50.0" x2="920" y2="50.0" stroke="#f1f3f4" stroke-width="1"/>
+<text x="70" y="54.0" text-anchor="end" font-family="Arial" font-size="11" fill="#5f6368">746</text>
+<g><title>Antioquia 2021S1</title><circle cx="806.5" cy="289.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Antioquia 2021S2</title><circle cx="806.5" cy="308.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Antioquia 2022S1</title><circle cx="584.4" cy="276.7" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Antioquia 2022S2</title><circle cx="584.4" cy="307.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Antioquia 2023S1</title><circle cx="446.3" cy="308.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Antioquia 2023S2</title><circle cx="446.3" cy="290.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Antioquia 2024S1</title><circle cx="180.9" cy="283.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Antioquia 2024S2</title><circle cx="180.9" cy="280.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Atlántico 2021S1</title><circle cx="366.0" cy="390.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Atlántico 2021S2</title><circle cx="366.0" cy="397.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Atlántico 2022S1</title><circle cx="198.9" cy="396.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Atlántico 2022S2</title><circle cx="198.9" cy="396.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Atlántico 2023S1</title><circle cx="110.5" cy="393.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Atlántico 2023S2</title><circle cx="110.5" cy="397.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Atlántico 2024S1</title><circle cx="100.0" cy="389.7" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Atlántico 2024S2</title><circle cx="100.0" cy="406.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bogotá, D.C. 2021S1</title><circle cx="280.8" cy="50.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bogotá, D.C. 2021S2</title><circle cx="280.8" cy="86.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bogotá, D.C. 2022S1</title><circle cx="141.0" cy="90.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bogotá, D.C. 2022S2</title><circle cx="141.0" cy="118.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bogotá, D.C. 2023S1</title><circle cx="298.7" cy="101.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bogotá, D.C. 2023S2</title><circle cx="298.7" cy="131.7" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bogotá, D.C. 2024S1</title><circle cx="211.5" cy="76.7" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bogotá, D.C. 2024S2</title><circle cx="211.5" cy="107.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bolívar 2021S1</title><circle cx="375.6" cy="423.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bolívar 2021S2</title><circle cx="375.6" cy="424.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bolívar 2022S1</title><circle cx="176.1" cy="423.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bolívar 2022S2</title><circle cx="176.1" cy="423.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bolívar 2023S1</title><circle cx="116.9" cy="423.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bolívar 2023S2</title><circle cx="116.9" cy="429.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bolívar 2024S1</title><circle cx="146.7" cy="422.7" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Bolívar 2024S2</title><circle cx="146.7" cy="428.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Boyacá 2021S1</title><circle cx="360.1" cy="429.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Boyacá 2021S2</title><circle cx="360.1" cy="428.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Boyacá 2022S1</title><circle cx="176.5" cy="431.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Boyacá 2022S2</title><circle cx="176.5" cy="433.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Boyacá 2023S1</title><circle cx="133.9" cy="430.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Boyacá 2023S2</title><circle cx="133.9" cy="431.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Boyacá 2024S1</title><circle cx="116.2" cy="430.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Boyacá 2024S2</title><circle cx="116.2" cy="431.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Caldas 2021S1</title><circle cx="327.1" cy="423.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Caldas 2021S2</title><circle cx="327.1" cy="431.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Caldas 2022S1</title><circle cx="110.9" cy="430.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Caldas 2022S2</title><circle cx="110.9" cy="425.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Caldas 2023S1</title><circle cx="84.6" cy="428.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Caldas 2023S2</title><circle cx="84.6" cy="429.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Caldas 2024S1</title><circle cx="85.1" cy="428.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Caldas 2024S2</title><circle cx="85.1" cy="429.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Caquetá 2021S1</title><circle cx="134.6" cy="437.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Caquetá 2022S1</title><circle cx="102.6" cy="439.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Caquetá 2022S2</title><circle cx="102.6" cy="439.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Caquetá 2023S1</title><circle cx="91.5" cy="439.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Caquetá 2023S2</title><circle cx="91.5" cy="439.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Caquetá 2024S1</title><circle cx="132.5" cy="437.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Caquetá 2024S2</title><circle cx="132.5" cy="436.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cauca 2021S1</title><circle cx="357.0" cy="433.7" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cauca 2021S2</title><circle cx="357.0" cy="431.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cauca 2022S1</title><circle cx="214.9" cy="434.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cauca 2022S2</title><circle cx="214.9" cy="436.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cauca 2023S1</title><circle cx="94.9" cy="435.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cauca 2023S2</title><circle cx="94.9" cy="434.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cauca 2024S1</title><circle cx="193.6" cy="432.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cauca 2024S2</title><circle cx="193.6" cy="434.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cesar 2021S1</title><circle cx="236.1" cy="432.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cesar 2021S2</title><circle cx="236.1" cy="435.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cesar 2022S1</title><circle cx="200.8" cy="432.7" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cesar 2022S2</title><circle cx="200.8" cy="433.7" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cesar 2023S1</title><circle cx="102.4" cy="438.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cesar 2023S2</title><circle cx="102.4" cy="436.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cesar 2024S1</title><circle cx="111.9" cy="434.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cesar 2024S2</title><circle cx="111.9" cy="432.7" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Córdoba 2021S1</title><circle cx="920.0" cy="435.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Córdoba 2021S2</title><circle cx="920.0" cy="436.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Córdoba 2022S1</title><circle cx="173.1" cy="431.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Córdoba 2022S2</title><circle cx="173.1" cy="435.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Córdoba 2023S1</title><circle cx="100.5" cy="430.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Córdoba 2023S2</title><circle cx="100.5" cy="434.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Córdoba 2024S1</title><circle cx="120.1" cy="431.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Córdoba 2024S2</title><circle cx="120.1" cy="434.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cundinamarca 2021S1</title><circle cx="796.7" cy="431.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cundinamarca 2021S2</title><circle cx="796.7" cy="431.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cundinamarca 2022S1</title><circle cx="188.1" cy="421.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cundinamarca 2022S2</title><circle cx="188.1" cy="429.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cundinamarca 2023S1</title><circle cx="124.2" cy="428.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cundinamarca 2023S2</title><circle cx="124.2" cy="430.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cundinamarca 2024S1</title><circle cx="196.5" cy="429.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Cundinamarca 2024S2</title><circle cx="196.5" cy="425.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Chocó 2021S1</title><circle cx="202.4" cy="436.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Chocó 2021S2</title><circle cx="202.4" cy="438.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Chocó 2022S1</title><circle cx="118.3" cy="438.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Chocó 2022S2</title><circle cx="118.3" cy="437.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Chocó 2023S1</title><circle cx="109.5" cy="438.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Chocó 2023S2</title><circle cx="109.5" cy="439.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Chocó 2024S1</title><circle cx="198.5" cy="436.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Chocó 2024S2</title><circle cx="198.5" cy="439.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Huila 2021S1</title><circle cx="328.5" cy="427.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Huila 2021S2</title><circle cx="328.5" cy="432.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Huila 2022S1</title><circle cx="388.3" cy="431.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Huila 2022S2</title><circle cx="388.3" cy="432.7" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Huila 2023S1</title><circle cx="439.8" cy="435.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Huila 2023S2</title><circle cx="439.8" cy="434.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Huila 2024S1</title><circle cx="223.2" cy="430.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Huila 2024S2</title><circle cx="223.2" cy="432.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>La Guajira 2021S1</title><circle cx="199.3" cy="437.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>La Guajira 2021S2</title><circle cx="199.3" cy="437.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>La Guajira 2022S1</title><circle cx="116.6" cy="437.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>La Guajira 2022S2</title><circle cx="116.6" cy="438.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>La Guajira 2023S1</title><circle cx="103.0" cy="438.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>La Guajira 2023S2</title><circle cx="103.0" cy="439.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>La Guajira 2024S1</title><circle cx="175.6" cy="436.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>La Guajira 2024S2</title><circle cx="175.6" cy="436.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Magdalena 2021S1</title><circle cx="294.7" cy="433.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Magdalena 2021S2</title><circle cx="294.7" cy="432.7" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Magdalena 2022S1</title><circle cx="265.8" cy="430.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Magdalena 2022S2</title><circle cx="265.8" cy="430.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Magdalena 2023S1</title><circle cx="356.0" cy="432.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Magdalena 2023S2</title><circle cx="356.0" cy="434.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Magdalena 2024S1</title><circle cx="100.1" cy="431.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Magdalena 2024S2</title><circle cx="100.1" cy="431.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Meta 2021S1</title><circle cx="319.4" cy="425.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Meta 2021S2</title><circle cx="319.4" cy="420.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Meta 2022S1</title><circle cx="131.0" cy="425.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Meta 2022S2</title><circle cx="131.0" cy="427.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Meta 2023S1</title><circle cx="114.1" cy="425.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Meta 2023S2</title><circle cx="114.1" cy="425.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Meta 2024S1</title><circle cx="89.2" cy="422.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Meta 2024S2</title><circle cx="89.2" cy="423.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Nariño 2021S1</title><circle cx="484.4" cy="429.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Nariño 2021S2</title><circle cx="484.4" cy="432.7" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Nariño 2022S1</title><circle cx="291.5" cy="431.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Nariño 2022S2</title><circle cx="291.5" cy="435.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Nariño 2023S1</title><circle cx="117.1" cy="431.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Nariño 2023S2</title><circle cx="117.1" cy="432.7" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Nariño 2024S1</title><circle cx="152.8" cy="431.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Nariño 2024S2</title><circle cx="152.8" cy="430.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Norte de Santander 2021S1</title><circle cx="450.6" cy="419.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Norte de Santander 2021S2</title><circle cx="450.6" cy="419.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Norte de Santander 2022S1</title><circle cx="146.9" cy="416.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Norte de Santander 2022S2</title><circle cx="146.9" cy="428.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Norte de Santander 2023S1</title><circle cx="499.5" cy="419.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Norte de Santander 2023S2</title><circle cx="499.5" cy="423.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Norte de Santander 2024S1</title><circle cx="119.5" cy="431.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Norte de Santander 2024S2</title><circle cx="119.5" cy="420.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Quindío 2021S1</title><circle cx="350.3" cy="428.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Quindío 2021S2</title><circle cx="350.3" cy="429.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Quindío 2022S1</title><circle cx="123.0" cy="431.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Quindío 2022S2</title><circle cx="123.0" cy="434.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Quindío 2023S1</title><circle cx="81.5" cy="435.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Quindío 2023S2</title><circle cx="81.5" cy="433.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Quindío 2024S1</title><circle cx="81.6" cy="430.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Quindío 2024S2</title><circle cx="81.6" cy="433.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Risaralda 2021S1</title><circle cx="200.5" cy="421.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Risaralda 2021S2</title><circle cx="200.5" cy="425.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Risaralda 2022S1</title><circle cx="181.3" cy="418.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Risaralda 2022S2</title><circle cx="181.3" cy="423.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Risaralda 2023S1</title><circle cx="131.2" cy="422.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Risaralda 2023S2</title><circle cx="131.2" cy="428.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Risaralda 2024S1</title><circle cx="187.5" cy="426.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Risaralda 2024S2</title><circle cx="187.5" cy="428.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Santander 2021S1</title><circle cx="290.3" cy="406.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Santander 2021S2</title><circle cx="290.3" cy="408.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Santander 2022S1</title><circle cx="298.0" cy="402.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Santander 2022S2</title><circle cx="298.0" cy="409.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Santander 2023S1</title><circle cx="255.5" cy="404.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Santander 2023S2</title><circle cx="255.5" cy="413.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Santander 2024S1</title><circle cx="133.5" cy="407.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Santander 2024S2</title><circle cx="133.5" cy="406.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Sucre 2021S1</title><circle cx="590.0" cy="438.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Sucre 2021S2</title><circle cx="590.0" cy="437.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Sucre 2022S1</title><circle cx="124.9" cy="436.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Sucre 2022S2</title><circle cx="124.9" cy="439.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Sucre 2023S1</title><circle cx="101.2" cy="433.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Sucre 2023S2</title><circle cx="101.2" cy="439.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Sucre 2024S1</title><circle cx="95.6" cy="440.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Sucre 2024S2</title><circle cx="95.6" cy="437.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Tolima 2021S1</title><circle cx="471.2" cy="429.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Tolima 2021S2</title><circle cx="471.2" cy="434.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Tolima 2022S1</title><circle cx="457.4" cy="431.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Tolima 2022S2</title><circle cx="457.4" cy="427.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Tolima 2023S1</title><circle cx="208.5" cy="429.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Tolima 2023S2</title><circle cx="208.5" cy="426.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Tolima 2024S1</title><circle cx="359.1" cy="426.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Tolima 2024S2</title><circle cx="359.1" cy="426.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Valle del Cauca 2021S1</title><circle cx="417.3" cy="361.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Valle del Cauca 2021S2</title><circle cx="417.3" cy="373.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Valle del Cauca 2022S1</title><circle cx="209.4" cy="362.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Valle del Cauca 2022S2</title><circle cx="209.4" cy="363.6" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Valle del Cauca 2023S1</title><circle cx="172.3" cy="368.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Valle del Cauca 2023S2</title><circle cx="172.3" cy="349.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Valle del Cauca 2024S1</title><circle cx="599.5" cy="352.1" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Valle del Cauca 2024S2</title><circle cx="599.5" cy="366.2" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Arauca 2021S1</title><circle cx="152.9" cy="438.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Arauca 2021S2</title><circle cx="152.9" cy="437.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Arauca 2022S1</title><circle cx="103.6" cy="437.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Arauca 2022S2</title><circle cx="103.6" cy="440.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Arauca 2023S1</title><circle cx="82.5" cy="438.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Arauca 2023S2</title><circle cx="82.5" cy="440.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Arauca 2024S1</title><circle cx="88.6" cy="437.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Arauca 2024S2</title><circle cx="88.6" cy="439.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Casanare 2021S1</title><circle cx="123.1" cy="437.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Casanare 2021S2</title><circle cx="123.1" cy="435.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Casanare 2022S1</title><circle cx="125.5" cy="434.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Casanare 2022S2</title><circle cx="125.5" cy="438.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Casanare 2023S1</title><circle cx="266.8" cy="435.8" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Casanare 2023S2</title><circle cx="266.8" cy="435.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Casanare 2024S1</title><circle cx="120.9" cy="433.7" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Casanare 2024S2</title><circle cx="120.9" cy="436.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Putumayo 2021S1</title><circle cx="189.9" cy="438.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Putumayo 2021S2</title><circle cx="189.9" cy="436.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Putumayo 2022S1</title><circle cx="106.2" cy="439.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Putumayo 2022S2</title><circle cx="106.2" cy="437.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Putumayo 2023S1</title><circle cx="141.9" cy="437.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Putumayo 2023S2</title><circle cx="141.9" cy="440.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Putumayo 2024S1</title><circle cx="105.3" cy="436.3" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Putumayo 2024S2</title><circle cx="105.3" cy="437.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>San Andrés y Providencia 2021S1</title><circle cx="80.0" cy="440.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>San Andrés y Providencia 2021S2</title><circle cx="80.0" cy="439.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>San Andrés y Providencia 2022S1</title><circle cx="85.1" cy="439.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>San Andrés y Providencia 2022S2</title><circle cx="85.1" cy="438.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>San Andrés y Providencia 2023S1</title><circle cx="82.4" cy="439.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>San Andrés y Providencia 2023S2</title><circle cx="82.4" cy="440.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>San Andrés y Providencia 2024S1</title><circle cx="85.1" cy="438.4" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>San Andrés y Providencia 2024S2</title><circle cx="85.1" cy="439.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Amazonas 2021S1</title><circle cx="88.8" cy="439.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Amazonas 2021S2</title><circle cx="88.8" cy="440.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Amazonas 2022S1</title><circle cx="87.5" cy="439.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Amazonas 2022S2</title><circle cx="87.5" cy="440.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Amazonas 2023S1</title><circle cx="86.2" cy="440.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Amazonas 2024S1</title><circle cx="87.9" cy="439.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Guaviare 2021S1</title><circle cx="95.9" cy="439.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Guaviare 2021S2</title><circle cx="95.9" cy="440.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Guaviare 2022S1</title><circle cx="81.6" cy="439.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Guaviare 2023S2</title><circle cx="84.0" cy="439.5" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Guaviare 2024S1</title><circle cx="88.2" cy="437.9" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<g><title>Guaviare 2024S2</title><circle cx="88.2" cy="439.0" r="3.5" fill="#1a73e8" fill-opacity="0.55"/></g>
+<text x="480.0" y="515" text-anchor="middle" font-family="Arial" font-size="13" fill="#202124">M1 dispositivos entregados rezagados</text>
+<text x="18" y="260.0" transform="rotate(-90 18 260.0)" text-anchor="middle" font-family="Arial" font-size="13" fill="#202124">M3 nuevas firmas tecnológicas</text>
+<text x="80" y="496" font-family="Arial" font-size="11" fill="#5f6368">Fuente: panel departamental consolidado. M3 usa proxy territorial por jurisdicción de cámara.</text>
+</svg>

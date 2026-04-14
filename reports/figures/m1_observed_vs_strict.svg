@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520">
+<rect width="100%" height="100%" fill="#fffdf7"/>
+<text x="70" y="28" font-family="Arial" font-size="20" font-weight="700" fill="#202124">Serie observada y serie consolidada estricta de entrega de equipos</text>
+<text x="70" y="46" font-family="Arial" font-size="12" fill="#5f6368">Comparación nacional anual indexada, 2015-2024</text>
+<line x1="70" y1="440.0" x2="930" y2="440.0" stroke="#e8eaed" stroke-width="1"/>
+<text x="60" y="444.0" text-anchor="end" font-family="Arial" font-size="11" fill="#5f6368">0</text>
+<line x1="70" y1="362.0" x2="930" y2="362.0" stroke="#e8eaed" stroke-width="1"/>
+<text x="60" y="366.0" text-anchor="end" font-family="Arial" font-size="11" fill="#5f6368">20</text>
+<line x1="70" y1="284.0" x2="930" y2="284.0" stroke="#e8eaed" stroke-width="1"/>
+<text x="60" y="288.0" text-anchor="end" font-family="Arial" font-size="11" fill="#5f6368">40</text>
+<line x1="70" y1="206.0" x2="930" y2="206.0" stroke="#e8eaed" stroke-width="1"/>
+<text x="60" y="210.0" text-anchor="end" font-family="Arial" font-size="11" fill="#5f6368">60</text>
+<line x1="70" y1="128.0" x2="930" y2="128.0" stroke="#e8eaed" stroke-width="1"/>
+<text x="60" y="132.0" text-anchor="end" font-family="Arial" font-size="11" fill="#5f6368">80</text>
+<line x1="70" y1="50.0" x2="930" y2="50.0" stroke="#e8eaed" stroke-width="1"/>
+<text x="60" y="54.0" text-anchor="end" font-family="Arial" font-size="11" fill="#5f6368">100</text>
+<line x1="70" y1="440" x2="930" y2="440" stroke="#202124" stroke-width="1.2"/>
+<line x1="70" y1="50" x2="70" y2="440" stroke="#202124" stroke-width="1.2"/>
+<text x="70.0" y="500" text-anchor="middle" font-family="Arial" font-size="11" fill="#5f6368">2015</text>
+<text x="261.1" y="500" text-anchor="middle" font-family="Arial" font-size="11" fill="#5f6368">2017</text>
+<text x="452.2" y="500" text-anchor="middle" font-family="Arial" font-size="11" fill="#5f6368">2019</text>
+<text x="643.3" y="500" text-anchor="middle" font-family="Arial" font-size="11" fill="#5f6368">2021</text>
+<text x="834.4" y="500" text-anchor="middle" font-family="Arial" font-size="11" fill="#5f6368">2023</text>
+<text x="930.0" y="500" text-anchor="middle" font-family="Arial" font-size="11" fill="#5f6368">2024</text>
+<polyline fill="none" stroke="#b3261e" stroke-width="2.5" points="70.0,50.0 165.6,276.1 261.1,303.9 356.7,326.3 452.2,423.5 547.8,378.7 643.3,347.7 738.9,439.5 834.4,440.0 930.0,440.0"/>
+<polyline fill="none" stroke="#0f9d58" stroke-width="2.5" points="70.0,50.0 165.6,276.1 261.1,303.9 356.7,326.3 452.2,423.5 547.8,378.7 643.3,347.7 738.9,439.5 834.4,402.0 930.0,429.8"/>
+<line x1="640" y1="26" x2="662" y2="26" stroke="#b3261e" stroke-width="3"/>
+<text x="668" y="30" font-family="Arial" font-size="12" fill="#202124">M1 observado anual</text>
+<line x1="640" y1="44" x2="662" y2="44" stroke="#0f9d58" stroke-width="3"/>
+<text x="668" y="48" font-family="Arial" font-size="12" fill="#202124">M1 consolidado estricto anual</text>
+<text x="70" y="468" font-family="Arial" font-size="11" fill="#5f6368">Fuente: CPE datos abiertos y verificación oficial CPE/MinTIC. Se usa agregación anual porque M1 no tiene frecuencia semestral homogénea en toda la serie.</text>
+</svg>

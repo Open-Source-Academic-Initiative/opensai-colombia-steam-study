@@ -1,0 +1,21 @@
+year,semester,period,m1_total_devices,m2_steam_first_course,m3_new_tech_firms,m1_reporting_departments,m2_reporting_departments,m3_reporting_departments,m1_total_devices_observed,m1_total_devices_strict,m1_strict_flag,m1_strict_status,m1_strict_note
+2015,1,2015S1,308199.0,147557.0,918.0,33,32,29,308199.0,308199.0,0,,
+2015,2,2015S2,308199.0,126543.0,900.0,33,32,29,308199.0,308199.0,0,,
+2016,1,2016S1,129502.5,179710.0,1350.0,33,32,28,129502.5,129502.5,0,,
+2016,2,2016S2,129502.5,134299.0,1223.0,33,32,28,129502.5,129502.5,0,,
+2017,1,2017S1,107544.0,160103.0,1313.0,33,32,28,107544.0,107544.0,0,,
+2017,2,2017S2,107544.0,140303.0,1097.0,33,32,28,107544.0,107544.0,0,,
+2018,1,2018S1,89884.5,143540.0,1406.0,33,33,29,89884.5,89884.5,0,,
+2018,2,2018S2,89884.5,121399.0,1233.0,33,33,30,89884.5,89884.5,0,,
+2019,1,2019S1,13012.0,146068.0,1583.0,33,32,28,13012.0,13012.0,0,,
+2019,2,2019S2,13012.0,115905.0,1444.0,33,33,28,13012.0,13012.0,0,,
+2020,1,2020S1,82076.0,156309.0,1412.0,33,32,29,82076.0,82076.0,0,,
+2020,2,2020S2,14833.0,118398.0,1801.0,33,32,30,14833.0,14833.0,0,,
+2021,1,2021S1,83883.0,176015.0,1745.0,33,32,30,83883.0,83883.0,0,,
+2021,2,2021S2,62013.0,136060.0,1547.0,33,32,29,62013.0,62013.0,0,,
+2022,1,2022S1,0.0,157913.0,1690.0,33,32,30,0.0,0.0,0,,
+2022,2,2022S2,800.0,142551.0,1478.0,33,32,29,800.0,800.0,0,,
+2023,1,2023S1,0.0,179316.0,1554.0,0,32,29,0.0,30000.0,1,doble_verificacion_consistente,"se usa la cota inferior 60.000, confirmada por CPE y MinTIC"
+2023,2,2023S2,0.0,168135.0,1481.0,0,32,29,0.0,30000.0,1,doble_verificacion_consistente,"se usa la cota inferior 60.000, confirmada por CPE y MinTIC"
+2024,1,2024S1,0.0,199539.0,1708.0,0,32,30,0.0,8026.5,1,doble_verificacion_parcial_con_discrepancia,se usa el mínimo común verificable centrado en entrega directa a estudiantes; no se incorporan entregas a sedes/docentes no consistentemente confirmadas
+2024,2,2024S2,0.0,179987.0,1572.0,0,32,29,0.0,8026.5,1,doble_verificacion_parcial_con_discrepancia,se usa el mínimo común verificable centrado en entrega directa a estudiantes; no se incorporan entregas a sedes/docentes no consistentemente confirmadas

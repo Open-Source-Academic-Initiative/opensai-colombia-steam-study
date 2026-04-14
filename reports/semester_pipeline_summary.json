@@ -1,0 +1,26 @@
+{
+  "panel_rows": 660,
+  "m1_cells": 528,
+  "m2_cells": 643,
+  "m3_cells": 579,
+  "internet_cells": 466,
+  "pib_cells": 1254,
+  "crosswalk_size": 57,
+  "m3_excluded_cameras": {
+    "19": 50,
+    "53": 77
+  },
+  "m3_excluded_no_one_year": 7142,
+  "m2_department_rule": "departamento de oferta del programa (única geografía departamental pública disponible en la fuente abierta oficial)",
+  "territorial_level": "departamento",
+  "time_frequency": "semestral",
+  "m1_annual_snapshot_years_split_50_50": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+  ],
+  "m1_invalid_fecha_corte_rows_excluded": 1119,
+  "m1_invalid_fecha_corte_devices_excluded": 22048.0
+}

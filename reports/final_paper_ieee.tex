@@ -1,0 +1,268 @@
+\documentclass[10pt,journal]{IEEEtran}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noquoting]{babel}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\hypersetup{hidelinks}
+
+\title{Entrega de equipos escolares y trayectorias STEAM y tecnológicas en Colombia}
+
+\author{%
+    Open~Source~Academic~Initiative~(OpenSAI)%
+\thanks{Open Source Academic Initiative (OpenSAI), \url{https://opensai.org/}. Correo de correspondencia: academic@opensai.org.}%
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Evaluamos si la entrega de equipos de cómputo a instituciones educativas oficiales en Colombia se asoció, con rezago temporal, con un mayor ingreso de estudiantes nuevos a programas STEAM y con una mayor creación de empresas de base tecnológica. Construimos primero un panel observacional \emph{departamento $\times$ semestre} para 2015S1--2024S2 con datos administrativos oficiales, pero reestimamos la inferencia principal en frecuencia anual porque la fuente abierta de Computadores para Educar no tiene temporalidad semestral homogénea en toda la serie. La exposición principal (\emph{M1}) se derivó del registro abierto de Computadores para Educar y, para lectura nacional reciente, se consolidó con una serie estricta doblemente verificada con documentos oficiales de Computadores para Educar y del Ministerio TIC. El resultado educativo (\emph{M2}) se construyó con bases consolidadas del SNIES para matrícula de primer curso en pregrado, clasificadas como STEAM mediante reglas conservadoras basadas en CINE/NBC. El resultado empresarial (\emph{M3}) se construyó a partir del registro nacional de Confecámaras/RUES, filtrando CIIU tecnológicos y exigiendo permanencia mínima de un año. Estimamos correlaciones y modelos con efectos fijos bidireccionales por departamento y año, con controles por accesos de internet fijo y PIB departamental. En la reestimación anual, \emph{M1 $\rightarrow$ M2} mostró una señal positiva específica en el rezago de 3 años (beta FE = 0.0776; $p \approx 0.0198$), mientras que los rezagos de 1 y 2 años no fueron concluyentes. Para \emph{M1 $\rightarrow$ M3}, no encontramos evidencia robusta de efecto positivo; el rezago de 6 años fue más compatible con una señal negativa débil ($p \approx 0.0523$). Con fuentes primarias abiertas y un enfoque conservador de medición, la evidencia es compatible con una asociación educativa rezagada y limitada hacia STEAM, pero no con un incremento robusto en la creación de empresas de base tecnológica.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Econometría de panel, matrícula de primer curso, registro mercantil, efectos rezagados, trayectorias educativas, transformación digital.
+\end{IEEEkeywords}
+
+\section*{Abstract (English)}
+We assess whether the delivery of computing devices to Colombian public schools was associated, with time lags, with higher first-year enrolment in STEAM undergraduate programmes and with higher creation of technology-based firms. We built a \emph{department $\times$ semester} panel for 2015S1--2024S2 from official open administrative sources and re-estimated the main inference at annual frequency, given that the open Computadores para Educar register is not homogeneously semestral across the full series. Exposure (\emph{M1}) combines the open CPE record with a strictly verified consolidation for 2023--2024 using official CPE and Ministry of ICT documents. The educational outcome (\emph{M2}) is STEAM first-year undergraduate enrolment from SNIES, classified conservatively via CINE/NBC rules. The business outcome (\emph{M3}) is newly registered technology firms from the Confecámaras/RUES national register, filtered by technology ISIC codes and one-year minimum activity. We estimated Pearson/Spearman correlations and two-way fixed-effects panel models controlling for fixed broadband access and departmental GDP, and ran robustness checks, temporal placebos and an explicit epistemic audit. In the annual specification, \emph{M1 $\rightarrow$ M2} shows a positive association at a 3-year lag ($\beta_{FE}=0.0776$; $p \approx 0.0198$), while 1- and 2-year lags are inconclusive. For \emph{M1 $\rightarrow$ M3}, we find no robust evidence of a positive effect; the 6-year lag is most consistent with a weak negative signal ($p \approx 0.0523$). Under conservative measurement and open primary sources, the evidence is consistent with a limited, lagged educational association towards STEAM, and not with a robust increase in technology-firm creation. All data, code, artifacts and derived outputs are openly released in the study repository.
+
+\textbf{Keywords (English):} panel econometrics; first-year enrolment; business register; lagged effects; educational trajectories; digital transformation.
+
+\section{Introducción}
+
+La dotación tecnológica en la educación básica y media ha sido presentada en América Latina como una política capaz de reducir brechas digitales y de modificar trayectorias educativas y productivas de mediano plazo. En Colombia, Computadores para Educar y el Ministerio TIC han mantenido durante años una estrategia amplia de entrega de equipos, laboratorios e insumos pedagógicos en sedes oficiales \cite{cpe_dataset,cpe_2023,cpe_2024}. Sin embargo, el hecho de que exista una política de dotación sostenida no implica, por sí solo, que sus efectos posteriores sobre matrícula en educación superior o sobre creación de empresas tecnológicas sean medibles y robustos.
+
+El problema empírico es exigente por tres razones. Primero, la política no fue implementada como experimento aleatorizado. Segundo, los resultados de interés son tardíos y dependen de múltiples procesos intermedios, entre ellos trayectorias escolares, oferta territorial de programas y ecosistemas productivos. Tercero, los registros administrativos abiertos disponibles no observan con igual calidad todos los eslabones del mecanismo causal. En particular, la geografía pública abierta del SNIES describe mejor la oferta territorial de los programas que la procedencia escolar del estudiante, mientras que el registro empresarial nacional no identifica de forma directa el departamento de operación económica de cada firma, sino la jurisdicción registral de la cámara correspondiente \cite{snies_bases,confecamaras_dataset}.
+
+En este contexto, el objetivo de este estudio fue evaluar si la entrega de equipos de cómputo a instituciones educativas oficiales se asoció, con rezagos temporales plausibles, con un mayor ingreso de estudiantes nuevos a programas STEAM y con una mayor creación de empresas de base tecnológica en Colombia. La hipótesis sustantiva inicial fue que una mayor exposición temprana a tecnologías digitales en la escuela podría aumentar la probabilidad de tránsito posterior hacia campos STEAM y, más tarde, de emprendimiento tecnológico. La hipótesis nula fue que dicha asociación no sería robusta una vez incorporadas heterogeneidad territorial, controles estructurales y pruebas de falsación.
+
+\section{Materiales y métodos}
+
+\subsection{Diseño del estudio}
+
+Realizamos un estudio observacional longitudinal con estructura de panel ecológico \emph{departamento $\times$ semestre}. La unidad de análisis fue el departamento colombiano, incluido Bogotá, D.C., entre 2015S1 y 2024S2. El panel potencial completo comprendió 660 celdas. No obstante, dado que la fuente de \emph{M1} no observa con frecuencia semestral homogénea todo el periodo, derivamos además un panel anual \emph{departamento $\times$ año} para la inferencia principal corregida.
+
+\subsection{Fuentes de datos}
+
+Usamos exclusivamente fuentes primarias oficiales abiertas como base del estudio. \emph{M1} provino del dataset abierto de Computadores para Educar en datos.gov.co \cite{cpe_dataset}. \emph{M2} provino de las bases consolidadas de estudiantes matriculados en primer curso del SNIES \cite{snies_bases}. \emph{M3} se construyó con el registro nacional de Confecámaras/RUES filtrado por CIIU tecnológicos \cite{confecamaras_dataset}. Los controles provinieron del registro oficial de accesos de internet fijo por departamento y trimestre \cite{internet_dataset} y del PIB departamental a precios constantes de 2015 \cite{pib_dataset}. Para resolver el vacío nacional reciente de \emph{M1}, contrastamos el registro abierto con comunicados y reportes oficiales de Computadores para Educar y del Ministerio TIC \cite{cpe_2023,mintic_2023,cpe_2024,mintic_2024}.
+
+\subsection{Variables}
+
+La exposición principal (\emph{M1}) fue el número de dispositivos entregados por departamento, sumando computadores y tabletas reportados en la fuente abierta de Computadores para Educar. La auditoría de semántica de fuente mostró que \emph{M1} no es semestral homogéneo en todo el periodo: 2015--2019 aparecen como cortes anuales de diciembre, 2020--2022 como cortes mensuales irregulares, 2021 incluye fechas inválidas duplicadas y 2023--2024 presentan vacíos en la fuente abierta. Por ello, para la descripción nacional y la inferencia principal usamos agregación anual de \emph{M1}. Además, construimos una serie nacional consolidada estricta basada en el mínimo común verificable entre dos fuentes oficiales para 2023 y 2024 \cite{cpe_2023,mintic_2023,cpe_2024,mintic_2024}. Esta serie se usó en las gráficas nacionales y en la interpretación temporal agregada, sin reemplazar la trazabilidad departamental del panel base.
+
+El resultado educativo (\emph{M2}) fue la matrícula nueva en programas STEAM de pregrado. La clasificación incluyó campos CINE amplios 05, 06 y 07, y una regla conservadora para programas tecnológicos de artes digitales. Para años con información incompleta de CINE, usamos un cruce de apoyo \emph{NBC $\rightarrow$ CINE} derivado desde la estructura 2024. Es importante señalar que \emph{M2} representa el departamento de oferta del programa, no el departamento donde el estudiante culminó grado 11, porque esa procedencia no estuvo disponible de manera abierta y consistente en la explotación utilizada \cite{snies_bases,ote_men}.
+
+El resultado empresarial (\emph{M3}) fue el número de firmas nuevas registradas en actividades tecnológicas con CIIU 6201, 6202, 6209, 6311, 2610, 2620, 2630, 2651, 2819, 7210, 3320, 9511 y 4651. Exigimos estado activo y permanencia mínima de un año documentado para reducir registros efímeros. La territorialización se hizo por jurisdicción de cámara de comercio; excluimos jurisdicciones ambiguas multi-departamento, particularmente Aguachica y Magangué \cite{confecamaras_dataset}.
+
+\subsection{Controles y estrategia analítica}
+
+Incluimos dos controles estructurales: accesos de internet fijo por departamento y PIB departamental. El registro de internet estaba originalmente en frecuencia trimestral y se promedió a semestre; para la reestimación anual se promedió además a año. El PIB anual se mantuvo en su misma escala temporal.
+
+La estrategia inferencial principal se reestimó en frecuencia anual mediante correlaciones de Pearson y Spearman, seguidas por modelos con efectos fijos bidireccionales por departamento y año mediante transformación \emph{de-mean}. Para \emph{M1 $\rightarrow$ M2} evaluamos lags de 1, 2 y 3 años. Para \emph{M1 $\rightarrow$ M3} evaluamos lags de 5, 6, 7 y 8 años, coherentes con una ventana de maduración empresarial más larga. La versión semestral previa se conservó solo como sensibilidad metodológica, ya no como lectura inferencial principal. Los valores \emph{p} se reportan como aproximaciones basadas en errores estándar analíticos clásicos; la replicación independiente mediante un solver OLS implementado desde cero confirma los coeficientes a cinco-seis decimales.
+
+\subsection{Protocolo de robustez y evaluación epistemológica}
+
+Aplicamos explícitamente criterios de falsabilidad, parsimonia, consistencia teórica y validación interna. Además, ejecutamos una batería de robustez con eliminación de controles, controles alternativos, exclusión de Bogotá, winsorización al 1\%, transformaciones logarítmicas, restricción a muestra balanceada y placebos temporales con ``M1 futura''. También construimos una matriz formal de sesgos y una sección de hipótesis rivales, con énfasis en sesgo de selección, endogeneidad de focalización y problemas de medición.
+
+\section{Resultados}
+
+\subsection{Consolidación descriptiva de la exposición}
+
+La primera decisión crítica del estudio fue diferenciar la serie observada de \emph{M1} y la serie consolidada estricta, ambas expresadas ya en frecuencia anual. La Fig.~\ref{fig:m1strict} muestra que el colapso aparente de \emph{M1} después de 2022 obedecía en buena medida a un problema de cobertura en la fuente abierta, no necesariamente a ausencia real de entregas. También muestra por qué la agregación anual es más fiel a la semántica de la fuente que una lectura semestral continua.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures_pdf/m1_observed_vs_strict.pdf}
+\caption{Serie observada y serie consolidada estricta de entrega de equipos. Comparación nacional anual. La versión consolidada adopta el mínimo común verificable entre fuentes oficiales para 2023 y 2024. Fuente: Computadores para Educar y Ministerio TIC.}
+\label{fig:m1strict}
+\end{figure}
+
+\subsection{Tendencias nacionales agregadas}
+
+La Fig.~\ref{fig:m1m2trend} compara la serie nacional anual consolidada de \emph{M1} con la agregación anual de \emph{M2}. El patrón visual no sugiere una relación simple ni monotónica entre ambas series, aunque sí permite una lectura más coherente del posible rezago educativo de mediano plazo que la versión semestral original.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures_pdf/m1_m2_semester_trends.pdf}
+\caption{Entrega de equipos y matrícula nueva STEAM. Índice nacional anual con \emph{M1} consolidado estricto y \emph{M2} agregado desde el panel departamental. Fuente: CPE/MinTIC y SNIES-MEN.}
+\label{fig:m1m2trend}
+\end{figure}
+
+La Fig.~\ref{fig:m1m3trend} compara \emph{M1} con \emph{M3} en frecuencia anual. Aunque ambas series aumentan en ciertos tramos, la asociación agregada sigue siendo insuficiente para sostener por sí misma una relación causal positiva. La concentración territorial del emprendimiento tecnológico en pocos departamentos sugiere la intervención de ecosistemas urbanos y productivos más complejos.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures_pdf/m1_m3_semester_trends.pdf}
+\caption{Entrega de equipos y nuevas firmas tecnológicas. Índice nacional anual con \emph{M1} consolidado estricto y \emph{M3} agregado desde el panel departamental. Fuente: CPE/MinTIC y Confecámaras-RUES.}
+\label{fig:m1m3trend}
+\end{figure}
+
+\subsection{Estimaciones principales}
+
+La Tabla~\ref{tab:main} resume la reestimación anual principal. En \emph{M1 $\rightarrow$ M2}, la señal fue no concluyente en lags de 1 y 2 años, pero apareció una asociación positiva específica en el lag de 3 años. En \emph{M1 $\rightarrow$ M3}, los coeficientes siguieron siendo pequeños y no respaldaron un efecto positivo robusto.
+
+\begin{table}[!t]
+\caption{Estimaciones principales con efectos fijos bidireccionales}
+\label{tab:main}
+\centering
+\begin{tabular}{>{\raggedright\arraybackslash}p{1.6cm} c c c c c c}
+\toprule
+Relación & Lag & $n$ & Pearson & Spearman & Beta FE & $p$ aprox. \\
+\midrule
+\emph{M1$\rightarrow$M2} & 1 a\~no  & 229 & 0.1739 & 0.3755 & -0.0461 & 0.2981 \\
+\emph{M1$\rightarrow$M2} & 2 a\~nos & 226 & 0.1640 & 0.4873 & 0.0175  & 0.5731 \\
+\emph{M1$\rightarrow$M2} & 3 a\~nos & 194 & 0.1478 & 0.4634 & 0.0776  & 0.0198 \\
+\emph{M1$\rightarrow$M3} & 5 a\~nos & 120 & 0.1910 & 0.5387 & 0.0001  & 0.6396 \\
+\emph{M1$\rightarrow$M3} & 6 a\~nos & 90  & 0.1881 & 0.5697 & -0.0003 & 0.0523 \\
+\emph{M1$\rightarrow$M3} & 7 a\~nos & 60  & 0.1580 & 0.5733 & -0.0001 & 0.1348 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Concentración territorial}
+
+La concentración espacial de los resultados fue marcada. En \emph{M2}, los mayores acumulados de matrícula nueva STEAM se observaron en Bogotá (1{,}046{,}191), Antioquia (428{,}721), Valle del Cauca (211{,}410), Santander (165{,}209) y Atlántico (164{,}472). En \emph{M3}, los mayores acumulados correspondieron a Bogotá (12{,}764), Antioquia (4{,}315), Valle del Cauca (2{,}616), Atlántico (1{,}460) y Santander (1{,}118).
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures_pdf/top_departments_m2.pdf}
+\caption{Departamentos con mayor matrícula nueva STEAM acumulada, 2015--2024. La medida corresponde al departamento de oferta del programa. Fuente: SNIES-MEN.}
+\label{fig:topm2}
+\end{figure}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures_pdf/top_departments_m3.pdf}
+\caption{Departamentos con mayor número acumulado de nuevas firmas tecnológicas, 2015--2024. La territorialización se hizo por jurisdicción de cámara. Fuente: Confecámaras-RUES.}
+\label{fig:topm3}
+\end{figure}
+
+\subsection{Evidencia asociativa departamental}
+
+La Fig.~\ref{fig:scatterm2} se conserva como sensibilidad visual semestral entre \emph{M1} rezagado y \emph{M2}. La nube de puntos es dispersa y refuerza que la lectura departamental fina sigue siendo altamente heterogénea.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures_pdf/m1_m2_semester_scatter.pdf}
+\caption{Asociación entre entrega rezagada de equipos y matrícula STEAM. Observaciones departamentales semestrales; lectura asociativa y no causal. Fuente: panel departamental consolidado.}
+\label{fig:scatterm2}
+\end{figure}
+
+La Fig.~\ref{fig:scatterm3} se conserva como sensibilidad visual semestral entre \emph{M1} rezagado y \emph{M3}. La dispersión es igualmente amplia y compatible con una relación débil o fuertemente condicionada por factores omitidos.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures_pdf/m1_m3_semester_scatter.pdf}
+\caption{Asociación entre entrega rezagada de equipos y nuevas firmas tecnológicas. \emph{M3} usa proxy territorial por jurisdicción de cámara. Fuente: panel departamental consolidado.}
+\label{fig:scatterm3}
+\end{figure}
+
+\subsection{Consistencia inferencial tras la corrección temporal}
+
+La reestimación anual cambió la interpretación sustantiva del estudio. La versión semestral previa estaba expuesta a falsa precisión temporal en \emph{M1}; por ello, hoy debe leerse como sensibilidad y no como evidencia principal. Tras corregir la frecuencia de análisis, \emph{M1 $\rightarrow$ M2} dejó de verse simplemente nulo: emergió una asociación positiva en el rezago de 3 años, pero no en los rezagos de 1 y 2 años. Esto impide afirmar un efecto educativo generalizado y obliga a interpretar la señal como específica y rezagada, y no como un efecto amplio y estable. En \emph{M1 $\rightarrow$ M3}, la corrección temporal no modificó la conclusión central: no hay evidencia positiva robusta y la señal más cercana a significancia sigue siendo débil y de signo negativo en el rezago de 6 años.
+
+\section{Discusión}
+
+Los resultados corregidos no respaldan una tesis de impacto positivo amplio y robusto de la entrega de equipos sobre ambos resultados de interés. Sin embargo, la reestimación anual sí modifica parcialmente el balance para \emph{M2}: aparece una asociación positiva específica en el rezago de 3 años, compatible con un efecto educativo demorado, aunque no observable de forma consistente en rezagos más cortos ni suficiente todavía para sostener una narrativa causal fuerte.
+
+Para \emph{M2}, la interpretación más prudente es que la señal positiva anual a 3 años es sugerente, pero no decisiva. Ello es coherente con una explicación mixta: la dotación digital escolar podría contribuir de forma limitada o indirecta, mientras que el crecimiento de la matrícula STEAM seguiría dependiendo en mayor medida de la expansión de la oferta institucional y territorial de la educación superior. Esta hipótesis rival conserva fuerza porque \emph{M2} mide mejor la geografía de oferta del programa que la procedencia escolar del estudiante.
+
+Para \emph{M3}, la evidencia sigue siendo menos favorable a una narrativa causal positiva. La creación de empresas tecnológicas aparece territorialmente concentrada en ecosistemas urbanos consolidados, especialmente Bogotá, Antioquia y Valle del Cauca. Esto es consistente con la literatura que asocia el emprendimiento tecnológico con densidad institucional, capital humano avanzado, infraestructura empresarial y financiamiento, más que con una política escolar histórica aislada.
+
+El estudio también mostró que mejorar la calidad metodológica puede cambiar, y no solo endurecer, la conclusión sustantiva. La corrección de semántica temporal en \emph{M1}, la serie consolidada estricta y la detección formal de sesgos hicieron al análisis más confiable y eliminaron una falsa precisión semestral. En términos epistemológicos, este resultado es valioso: una hipótesis útil no es la que sobrevive por complacencia analítica, sino la que resiste intentos sistemáticos de falsación y de corrección de constructos.
+
+\section{Limitaciones}
+
+Este estudio tiene limitaciones importantes. Primero, \emph{M2} no captura la procedencia escolar del estudiante, sino el departamento de oferta del programa. Segundo, \emph{M3} usa un proxy territorial por jurisdicción de cámara y una definición de empresa tecnológica basada en CIIU, que no agota el concepto de empresa de base tecnológica. Tercero, los rezagos evaluados son plausibles, pero no únicos; otros horizontes temporales podrían arrojar patrones distintos. Cuarto, los valores $p$ se interpretaron como aproximaciones exploratorias y no sustituyen inferencia robusta con errores estándar más avanzados. Quinto, la focalización de la política pudo responder a necesidades previas, introduciendo endogeneidad residual no eliminada por completo con efectos fijos. Sexto, la corrección anual mejora la coherencia temporal de \emph{M1}, pero reduce la granularidad inferencial disponible.
+
+Séptimo, aunque las fuentes primarias utilizadas son oficiales y abiertas, la \emph{vintage} exacta de cada extracción no puede verificarse plenamente con la evidencia archivada en este workspace, porque no se preservaron snapshots inmutables de descarga con sello de tiempo y hash en el momento original de construcción del estudio. Por ello, la trazabilidad de versión de fuente debe considerarse alta, pero no perfecta.
+
+Octavo, la cobertura del control de accesos de internet fijo es incompleta en los primeros años del panel, especialmente en 2015 y de forma parcial en 2016. Esta limitación reduce la muestra efectiva de algunos modelos con controles y obliga a interpretar las estimaciones condicionadas con cautela adicional.
+
+\section{Conclusiones}
+
+Con base en un panel departamental corregido y una reestimación anual alineada con la semántica temporal real de \emph{M1}, encontramos evidencia compatible con una asociación positiva específica entre la entrega de equipos y la matrícula nueva STEAM en un rezago de 3 años, pero no con un efecto educativo positivo generalizado en todos los rezagos plausibles. Para la creación de empresas de base tecnológica, no encontramos evidencia robusta de impacto positivo.
+
+El principal aporte del estudio no es confirmar una narrativa optimista predefinida, sino delimitar con precisión qué puede sostenerse y qué no puede sostenerse con las fuentes actualmente abiertas. En ese sentido, el trabajo deja tres tareas prioritarias para investigaciones futuras: acceder a microdatos que permitan observar la procedencia educativa del estudiante en \emph{M2}; mejorar la validez territorial y conceptual del indicador empresarial \emph{M3}; y desarrollar una serie primaria de \emph{M1} con temporalidad homogénea observada, preferiblemente anual o con fecha efectiva de entrega.
+
+\section*{Disponibilidad de datos, ética y transparencia}
+
+Todos los artefactos del estudio ---datos crudos, paneles derivados, scripts del pipeline, figuras, reportes de validación, auditorías iterativas, manuscrito IEEE y cadena de custodia con hashes SHA-256--- están publicados de forma abierta en el repositorio oficial del estudio: \url{https://github.com/Open-Source-Academic-Initiative/opensai-colombia-steam-study}. Las fuentes primarias son registros oficiales abiertos de entidades públicas colombianas. Cualquier persona puede replicar el estudio de extremo a extremo ejecutando \texttt{full\_pipeline\_audit.sh} sobre el entorno Python documentado en el repositorio. La política editorial de OpenSAI es de apertura radical por defecto: todo el contenido y la evidencia asociada a sus estudios se publican bajo licencias libres en el momento mismo de su difusión.
+
+No se requirió aval de comité de ética porque el estudio utilizó exclusivamente datos secundarios agregados y registros administrativos abiertos, sin intervención sobre personas ni acceso a información individual identificable.
+
+\textbf{Financiamiento.} Este estudio fue ejecutado de manera independiente por Open Source Academic Initiative (OpenSAI), organización sin ánimo de lucro, con recursos propios y sin financiación externa pública, privada o comercial.
+
+\textbf{Conflicto de interés.} OpenSAI declara que no mantiene conflictos de interés financieros, comerciales ni institucionales que hayan condicionado el diseño, la ejecución, el análisis o la interpretación de este estudio.
+
+\textbf{Contribuciones de autoría (CRediT).} Open Source Academic Initiative (OpenSAI): conceptualización, metodología, curación de datos, validación, análisis formal, visualización, redacción, revisión y edición del manuscrito final, administración del proyecto y supervisión.
+
+\textbf{Licencia y acceso abierto.} Este trabajo se publica en acceso abierto bajo la licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0), que permite copiar, redistribuir, adaptar y reutilizar el contenido, incluso con fines comerciales, otorgando el crédito correspondiente a OpenSAI.
+
+\textbf{Compromiso institucional de apertura.} Open Source Academic Initiative (OpenSAI) es una organización sin ánimo de lucro dedicada a promover el uso, la producción y la apropiación social de tecnologías abiertas, datos abiertos y ciencia abierta. Todos los productos y resultados de OpenSAI ---incluyendo datos derivados, código fuente, documentación, figuras, manuscritos y materiales de auditoría--- son abiertos por definición y se distribuyen junto con los estudios desde su primera publicación.
+
+\textbf{Licencia de software.} Todo el software desarrollado para la recolección, depuración, integración, análisis y visualización de datos en este estudio se publica por OpenSAI bajo la licencia GNU General Public License versión 3 (GPL v3), garantizando acceso al código fuente, reutilización, auditoría y redistribución bajo los mismos términos de libertad de software.
+
+\section*{Apéndice A. Cadena de custodia y replicabilidad}
+
+Auditoría iterativa ejecutada en cuatro pasadas incrementales (2026-04-14). Entorno: Linux 6.17, Python 3.12.3, numpy 2.4.4, pandas 3.0.2; la replicación independiente de los coeficientes se ejecutó adicionalmente en Python puro. La agregación del panel departamental a totales nacionales coincide exactamente año a año (M1, M2, M3). Los coeficientes principales \emph{M1$\rightarrow$M2} lag 3 años ($\beta{=}0.0776$, $p{=}0.0198$) y \emph{M1$\rightarrow$M3} lag 6 años ($\beta{=}-2.57{\times}10^{-4}$, $p{=}0.0523$) fueron replicados independientemente con un solver OLS implementado desde cero, obteniendo coincidencia a 5--6 decimales con los CSV del pipeline.
+
+\textbf{Hashes SHA-256 de artefactos críticos:}
+
+\begin{itemize}\footnotesize
+\item \texttt{data/m1/raw/computadores\_para\_educar.csv}: \texttt{96e9638c\ldots3233}
+\item \texttt{data/m3/raw/confecamaras\_tech\_ciiu\_2015\_2024.csv}: \texttt{1ddb85c5\ldots20a4}
+\item \texttt{data/controls/raw/internet\_fijo\_depto\_trimestre.csv}: \texttt{5007dfcb\ldots7c7f3}
+\item \texttt{data/controls/raw/pib\_departamental\_constante.csv}: \texttt{a460b01f\ldots6eff6}
+\item \texttt{data/processed/panel\_annual\_m1\_m2\_m3\_controls.csv}: \texttt{eb821f04\ldots1abbfd}
+\item \texttt{data/processed/panel\_semester\_m1\_m2\_m3\_controls.csv}: \texttt{f0006f9d\ldots2e4f13}
+\item \texttt{data/processed/robustness\_m1\_m2.csv}: \texttt{25d0ffc0\ldots2ecaa}
+\item \texttt{data/processed/robustness\_m1\_m3.csv}: \texttt{f454f670\ldots07737}
+\item \texttt{data/processed/m1\_m2\_annual\_results.csv}: \texttt{cfec49ba\ldots27a1}
+\item \texttt{data/processed/m1\_m3\_annual\_results.csv}: \texttt{9f6fa13f\ldots03ab}
+\end{itemize}
+
+\textbf{Vintage.} Los archivos CSV locales carecen de metadatos de descarga; las descargas se fechan por el archivo local (abril 2026). Los portales \texttt{pyqj-s96k}, \texttt{c82u-588k}, \texttt{n48w-gutb} y \texttt{kgyi-qc7j} están sujetos a revisiones retroactivas, por lo que los hashes anteriores fijan de forma inequívoca la versión usada en este estudio.
+
+\begin{thebibliography}{10}
+
+\bibitem{cpe_dataset}
+Computadores para Educar, ``Computadores para Educar,'' datos.gov.co, conjunto \texttt{pyqj-s96k}. [En línea]. Disponible: \url{https://www.datos.gov.co/d/pyqj-s96k}
+
+\bibitem{snies_bases}
+Ministerio de Educación Nacional, ``Bases consolidadas del SNIES: estudiantes matriculados en primer curso.'' [En línea]. Disponible: \url{https://snies.mineducacion.gov.co/1778/w3-propertyvalue-67252.html?_noredirect=1}
+
+\bibitem{internet_dataset}
+Ministerio TIC, ``Accesos de internet fijo por departamento,'' datos.gov.co, conjunto \texttt{n48w-gutb}. [En línea]. Disponible: \url{https://www.datos.gov.co/d/n48w-gutb}
+
+\bibitem{pib_dataset}
+Departamento Administrativo Nacional de Estadística, ``PIB departamental a precios constantes de 2015,'' datos.gov.co, conjunto \texttt{kgyi-qc7j}. [En línea]. Disponible: \url{https://www.datos.gov.co/d/kgyi-qc7j}
+
+\bibitem{confecamaras_dataset}
+Confecámaras, ``Registro nacional de empresas activas,'' datos.gov.co, conjunto \texttt{c82u-588k}. [En línea]. Disponible: \url{https://www.datos.gov.co/d/c82u-588k}
+
+\bibitem{cpe_2023}
+Computadores para Educar, ``Computadores para Educar llegó a más regiones en el 2023,'' 28 dic. 2023. [En línea]. Disponible: \url{https://www.cpe.gov.co/publicaciones/5448/computadores-para-educar-llego-a-mas-regiones-en-el-2023/}
+
+\bibitem{mintic_2023}
+Ministerio TIC, ``Así avanzaron las TIC en Colombia durante el 2023,'' 2024. [En línea]. Disponible: \url{https://www.mintic.gov.co/portal/inicio/Sala-de-prensa/Noticias/333627:Asi-avanzaron-las-TIC-en-Colombia-durante-el-2023}
+
+\bibitem{cpe_2024}
+Computadores para Educar, ``Rendición de cuentas 2024,'' 30 dic. 2024. [En línea]. Disponible: \url{https://www.cpe.gov.co/publicaciones/5560/rendicion-de-cuentas-2024/}
+
+\bibitem{mintic_2024}
+Ministerio TIC, ``Informe de gestión 2024,'' PDF institucional, 2024. [En línea]. Disponible: \url{https://mintic.gov.co/portal/715/articles-399819_recurso_1.pdf}
+
+\bibitem{ote_men}
+Ministerio de Educación Nacional, ``Observatorio de Trayectorias Educativas: sistema de consulta,'' 2025. [En línea]. Disponible: \url{https://ote.mineducacion.gov.co/sistema-consulta/generar}
+
+\end{thebibliography}
+
+\end{document}
